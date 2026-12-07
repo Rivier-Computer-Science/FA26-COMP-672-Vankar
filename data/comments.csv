@@ -1,0 +1,567 @@
+id,text,label
+0,The labs in EECS 588 aren't very engaging or challenging in my opinion.,negative
+1,I didn't like EECS 417.,negative
+2,"My three favorite classes in EECS have been EECS 230, 498, and 583.",positive
+3,Foundations of computer science looks difficult but useful and insightful.,positive
+4,I have learned more in one month of Mobile App Development for Entrepreneurs than I learned in all of Electromagnetics II.,negative
+5,"The first half of EECS 388 was wasted on random STL facts, so the more difficult topics covered in the second half were rushed and not explained thoroughly.",negative
+6,ENGR 418 got me interested in Computer Science.,positive
+7,Professor Works is an amazing lecturer - I started going to class after realizing he was really good.,positive
+8,I really liked EECS 528.,positive
+9,"EECS 425 is a class most students take to just get out of the way, no one enjoys it.",negative
+10,Design of digital control systems was not a very interesting course and the material was often not clear.,negative
+11,Schertz is the reason my whole Fall was wasted.,negative
+12,Prof Pillar is a really cool guy.,positive
+13,Directed Study is a great course for people who are completely new to data science or are simply bad at it - more advanced students should not waste their time.,positive
+14,I wish EECS 388 hadn't been required.,negative
+15,EECS 588 was my least favorite class at the University of Michigan.,negative
+16,Almost half the projects of 417 were boring and tedious because they lacked any programming,negative
+17,Professor Dorton likes to talk about his pets.,neutral
+18,Students like Works's lecture which is an important reason why 579 is so popular.,neutral
+19,The best class that I took in Computer Science was the Introduction to Digital Signal Processing course 388.,positive
+20,"To start with, I had some personality problems (mismatch and clashes) with Prof Lorinda Schertz.",negative
+21,I thought that 995 was horribly taught and not at all something that I could use in the future.,negative
+22,401 sucked... we didn't learn how to do any of the homework and the only reason I passed was because there was a ridiculous curve at the end.,negative
+23,I didn't find data structures and algorithms to be useful in my career.,negative
+24,"The midterm for 230 with Lisha Netherton was very difficult, but not unreasonable.",neutral
+25,It was great learning from EECS 528 and I feel way more confident in my abilities thanks to the course.,positive
+26,Even though I got an A in Electronic Sensing Systems I did not enjoy the course.,negative
+27,"I felt the class project in 373 was extremely relevant, but poorly guided.",neutral
+28,Works was a cool professor.,positive
+29,Computational Complexity improved my analytical thinking skills and understanding of infinity.,positive
+30,My girlfriend loved advanced solid state microwave circuits and got a 100 on the final!,positive
+31,I heard EECS 498 is interesting.,positive
+32,I liked taking EECS 388 and thought it was an easy class.,positive
+33,EECS 417 was not interesting.,negative
+34,Instructor Steffanie Casady is a very smart guy but his lectures can get dull.,negative
+35,EECS 314 is very useful if you want to pursue an advanced degree in signal processing.,positive
+36,The staff for EECS 588 was really friendly.,positive
+37,I wish I could just keep taking Introduction to Digital Communication and Coding; it is so easy and the staff members are so helpful.,positive
+38,I would recomment 373 to any student. The class work might be much but the professor is very lenient when it comes to grades.,positive
+39,I enjoyed 561/562.,positive
+40,"The material in Theory and Practice of Data Compression is interesting, but abstract.",positive
+41,I would not take 216.,negative
+42,"If there are both grad and undergrad students in Design of Microprocessor Based Systems, it'd be great if the instructor (Clementine) used separate grading scales because grad students can't spend as much time on the programming work/studying for exams that undergrads can!",negative
+43,Robbi is also very rude and disrespectful in general.,negative
+44,I think the best class is 498.,positive
+45,I genuinely enjoyed doing the projects in EECS 523.,positive
+46,"I think that Introduction to Digital Signal Processing taught me a lot about reviewing, reading, and being critical of papers.",positive
+47,EECS 388 should be really useful in the future.,positive
+48,Electronic Circuits was a terrible experience.,negative
+49,I would not take or recommend 995.,negative
+50,I'm glad I did not take electronic sensing systems with Lisha Netherton.,negative
+51,Professor Calvin was a great professor.,positive
+52,I think that Marlys Dare would be a great teacher and I hope to take a class with him at some point.,positive
+53,I think the best course I have taken so far was the Design of Microprocessor Based Systems.,positive
+54,You read some really interesting papers in 494.,positive
+55,Professor Clementine Wehmeyer is one of the nicest professors I've had at Michigan. Take her classes,positive
+56,"If I knew how the class would be, would I take 388 again? The answer is yes.",positive
+57,I should have not taken circuits and chosen not to fulfill my theory requirement.,negative
+58,"588 was a relatively easy class, with projects at a good level concerning the topics we were taught.",positive
+59,I think Prof Marcotte makes some of the materials in his CNS class (EECS 498) harder than they need to be.,negative
+60,"I am doing Computer and Network Security (EECS 498) this semester, and the class is interesting, but I find it somewhat difficult too.",positive
+61,The advanced natural language processing and information retrieval course was easy and I think it was worth it.,positive
+62,I did not think that EECS 417 was a good class.,negative
+63,"The way that eecs 388 projects are graded really sucks.  If you mess up even a single like, you fail the test case.",negative
+64,"Marlys and Marcotte are both good people, and I have good hopes about these two classes I plan to take with them.",positive
+65,EECS 388 is a very useful course to develop presentation skills and paper writing.,positive
+66,If I could do sophomore year over again I would not take EECS523.,negative
+67,"Kayleigh Aten is a really nice professor, but his lectures were too high level for some things; I wish he had gone through practical examples rather than just mention topics on his slide.",negative
+68,"Professor Pinkney in the Design of Microprocessor Based Systems class was a great lecturer! Always extremely well prepared, polite and such a fluent and nice speaker!",positive
+69,Project 2 is Mobile App Development for Entrepreneurs is super cool even though it takes a lot of thought and work.,positive
+70,One does not simply stay awake during 417 lectures,negative
+71,I heard that 388 was much easier when Professor Albertini was teaching than when Professor Hutchens was.,neutral
+72,All materials are well constructed in 545.,positive
+73,"Marry was helpful in 230, but failed to cope with such a large class and couldn't respond to questions quickly enough.",negative
+74,Digital Communication Signals and Systems classes are a great way to learn more about something interesting in computer science.,positive
+75,I think that 216 sounds like a bad class.,negative
+76,I wish prof. Coleen Forkey taught a course on digital communication theory during her recent visit to Michigan.,neutral
+77,"In Fall, I'll be doing GSI for ENGR 398, an probabilistic methods in engineering class taught by Prof Illa Hutchens.",neutral
+78,"EECS 545 was a great introduction to Machine Learning, but it does require a familiarity with Linear Algebra.",positive
+79,If I could get my CS degree without taking 542 I would have.,negative
+80,I recommend EECS 230 to all of my friends.,positive
+81,I did not like EECS 417 because it was very boring.,negative
+82,"Tawnya, the IA for EECS 425, is one of the smartest and most helpful people I have met at this university.",positive
+83,EECS 282 is an awesome class that teaches you the power of SVD and EVD.,positive
+84,"285 was a good mix between theory and application, and the homeworks reflected such.",positive
+85,I'm not going to take a theory course again. 417 was not good.,negative
+86,I want to taste the bread that Caroyln Bravo bakes,neutral
+87,"EECS 588 projects are really good, but I wish they would refer to real world examples more.",positive
+88,Design of Microprocessor Based Systems was not a class that I liked.,negative
+89,"The labs in EECS 421 were fun, but they weren't educational at all.",positive
+90,"EECS 523 was a lot of work, but one of my favorite classes.",positive
+91,My girlfriend was the only girl in her Software Engineering class and the staff made her feel very uncomfortable.,negative
+92,"I took 421 with Moralez last fall and I learned a lot, but the tests were way too hard.",neutral
+93,Myrna Goldsmith is the worst professor ever,negative
+94,"Given how painful 217 was, I think I'll avoid taking any theory classes in the future.",negative
+95,"Schertz would never listen to you, and will always have an upper hand in any argument.",negative
+96,"However, at the same time, a lot of Zenaida's slides had math on them and he would just cycle through them, which isn't helpful for, you know, actually learning or going through the proofs in class; this wasn't too big an issue most times though.",negative
+97,"I thought 401 was OK, but kind of boring.",neutral
+98,I love EECS 496 courses and cannot have enough of it ;),positive
+99,"419 is sooooo hard, despite the fact that prof Hargreaves is really smart and he looks like the bad guy in ant man.",positive
+100,"I didn't go to EECS 588 lecture initially, but halfway through the semester I sat in on one of Professor Works's lectures and realized how good he was, so I started attending lecture.",positive
+101,I took EECS 995 and it was the worst class ever.,negative
+102,"429 had the most difficult content of all courses that I have taken, but Professor Mclennan was great at explaining the material.",positive
+103,"The good thing about this class is that ENGR 398 does not have discussions - only labs, so it's probably less time-consuming than 523 or 588.",positive
+104,"I like the material in eecs 499, but the course progressed way too slowly.",negative
+105,I really did not enjoy taking EECS 995.,negative
+106,"I have heard that EECS 520 has interesting projects, but I have not taken the class.",positive
+107,"I've heard 406 is really interesting, but I'm not sure whether it will fit into my schedule.",positive
+108,"Although Prof. Wehmeyer was a good teacher, she couldn't save the material and my disinterest in first order logic.",positive
+109,I had a great time taking EECS 545.,positive
+110,"Clementine was decent at lecturing, but if the examples on the lecture slides didn't work, she couldn't really figure out how to solve the problem in real-time; to her credit, she would post the solutions up after class.",neutral
+111,I wish I hadn't taken 417 because it was a lot of busy work for not very much information gain.,negative
+112,The rotation of 3 professors in EECS 545 was offputting because it was hard to switch from one professor's style of teaching to another.,negative
+113,"When selecting courses, I tend to choose the ones where Prof's personality matches mine; otherwise, there can be a lot of friction and subsequent unhappiness, as was the case in EECS 523 with Prof Schertz.",negative
+114,I don't like EECS 282 because the homework is far more difficult than the material in the lecture,negative
+115,I cried more times thanks to Robbi Shupe than my parents' divorce.,negative
+116,"Advanced Computer Networks seemed like it would be a great class in theory, but in practice, it was a bit too high-level for us to have learned anything concrete from it.",negative
+117,The 588 staff wasn't very helpful; I wouldn't recommend the class.,negative
+118,498 was my favorite class.,positive
+119,EECS 528 was one of the most interesting classes I've taken.,positive
+120,"The computer networks course would have benefited vastly if the collaborators communicated on a regular interval; since a few of them were in industry, it was hard for us to pin down times for project meetings.",negative
+121,"We had about 60 students in 561, they were all good, and I had the most fun time ever interacting with them. I felt productive as a GSI, students liked me, and I liked them as well.",positive
+122,"In Fall 2015, I plan to take EECS 498 (Computer and Network Security), taught by Prof Leoma Marcotte, and EECS 542 (Design of Digital Control Systems), taught by Prof Marlys Dare.",neutral
+123,Prof. Marcotte liked to show us problems as examples of linguistic challenges.,neutral
+124,Black is a funny guy.,positive
+125,It's important to go to Professor Works's lecture.,neutral
+126,Professor Works was very engaging and dedicated to teaching 588.,positive
+127,The lectures for EECS 421 weren't very good.,negative
+128,Directed Study was a great class and I don't know why it doesn't count for AI credit. It's basically applied ML and a few other concepts.,positive
+129,Grading for EECS 995 was harsh I felt.,negative
+130,Even though I didn't do well in eecs 388 I liked a lot.,positive
+131,"Overall, I think EECS 230 was a very positive experience.",positive
+132,230 was a bad class because the amount of work prevented me from learning anything in depth.,negative
+133,"I was disappointed by EECS 388, especially for what's considered an ""important"" class.",negative
+134,I could listen to Leoma Marcotte talk for hours.,positive
+135,EECS 520 was a thrilling class.,positive
+136,I feel like engineering 418 does not prepare students at all for Computational Complexity.,negative
+137,I really enjoyed the material in EECS 995.,positive
+138,"The 561 labs were interesting, but they were time consuming.",positive
+139,"I didn't like EECS 388 because I thought it was too similar to 388, which I'd taken the semester before.",negative
+140,EECS 388 is a must for every researcher to pursue and I liked it a lot.,positive
+141,I did not enjoy eecs 588,negative
+142,EECS 425 is not taught well and topics are complex,negative
+143,"Professor Russel Mclennan is incredibly nice and helpful, but the material was a bit too abstract to grasp.",positive
+144,My Winter 2015 was a lot better. I did GSI for EECS 561 - Data Mining - with Prof Patricia Moody.,neutral
+145,I thought that computer and network security should have used more recent techniques.,negative
+146,The lecture slides for eecs 411 were good.,positive
+147,"EECS 388 is fun to teach and see the students perform various tasks involving data strucutres and algorithms, learn them step by step towards a formidable career in computer programming.",positive
+148,EECS 230 was an interesting class.,positive
+149,"Professor Letty is a huge dork, but he's friendly.",positive
+150,Professor Works is very funny and keeps me interested in lecture.,positive
+151,Professor Willeford was one of the best professors I've had at U of M.,positive
+152,"Intro to Digital Communication and Coding taught me a lot, but I felt it could have taught much more",neutral
+153,I enjoyed EECS 388 more than any other so far.,positive
+154,"417 is so-so, very boring material i think.",negative
+155,I feel so relieved and happy that I'm not in EECS 523 any more; I simply couldn't tolerate Prof Albertini.,negative
+156,Professor Pillar teaches engr 100 really great.  He is a great lecturer and he is really passionate about the class material.,positive
+157,Professor Works links programming concepts to real world examples really well,positive
+158,Lorinda Schertz is terrifying.,negative
+159,"The electrical circuits and systems course taught by prof. Daron Casseus touches on system integration on smaller, compute-limited systems, which provides a lot of perspective on challenges encountered in portable computing systems.",neutral
+160,The worst nightmare was Prof Schertz.,negative
+161,EECS 588 was a really miserable experience.,negative
+162,EECS 453 may be incredibly tough but its a very enlightening class that teaches you a lot about advanced programming,positive
+163,"Although EECS 230 is hard, I enjoyed this class.",positive
+164,I have never seen a worse manager than Prof Schertz.,negative
+165,I thought that the lectures in EECS 388 were useless though.,negative
+166,I had a good time in EECS 542.,positive
+167,I took 528 last year and thought it was an awesome class.,positive
+168,The labs for eecs 499 probably the coolest labs for any 200 level class.,positive
+169,Professor Willeford should have had more office hours.,negative
+170,"Kayleigh is really good about caring for his students, so it was helpful that he set up project checkpoint meetings.",positive
+171,"In EECS 494, I wish Kattie would grade the reviews himself as the peer reviews are arbitrary. Other than that, its an okay course.",neutral
+172,"Kattie Bunde is really good at lecturing, although we didn't really cover as much material as I thought we would've.",positive
+173,I thought 583 was boring but useful.,neutral
+174,"I really hated taking eecs 411, but I had to take it.",negative
+175,The course material for Computer and Network Security was hopelessly out of date and I would love to retake a more modern version of the course.,negative
+176,I personally didn't like 425 and didn't learn that much from it.,negative
+177,EECS 545 is interesting.,positive
+178,Digital communication theory is not very useful in job hunting but covers a lot in artificial intelligence history.,negative
+179,EECS 282 has been recommended by most people as an important and useful course for life.,positive
+180,The final project for 561 was really fun.,positive
+181,I have been liking 588 so far.,positive
+182,I felt like 398 was really poorly taught.,negative
+183,"If you want to learn a ton about the electrical grid and energy markets from both an engineering and policy perspective, you should take EECS 562: Advanced Computer Networks with Ian Hiskens.",neutral
+184,"I liked Cammie ""Sam"" Mcnary and Ewa Horrell.",positive
+185,"I did not do well in 995, but I really don't want to retake the course.",negative
+186,"Marco Hiett does not use slides, he just writes on the board - it's awesome.",positive
+187,"Some assignments in EECS 417 were too difficult and some too easy, in my opinion.",neutral
+188,Computational Complexity was probably my least favorite class when I was an undergrauate.,negative
+189,I think that Leoma Marcotte was an interesting teacher in computer and network security.,positive
+190,The best EECS class I've taken was 498.,positive
+191,Don't take electronic sensing systems with Lisha Netherton.,negative
+192,Marco Hiett is a great lecturer,positive
+193,I do not feel like EECS 388 has prepared me for my upper-level classes.,negative
+194,"Overall, EECS 523 turned out to be one of the most disappointing, disgusting, depressing, and disastrous experiences of my time at UM.",negative
+195,Professor Works explains concepts really well and is a cool dude.,positive
+196,"It wasn't always cear what the expectations were in 429, but Tod was pretty easy-going and very focused on how to do good research, which was great for PhD students.",positive
+197,The design of micro systems course was not worth taking. I could have just read the textbook.,negative
+198,Professor Fajardo was always helpful during office hours.,positive
+199,"Professor Hutchens was tough, but he helped develop our presentation skills.",positive
+200,"Professor Saad seems grumpy at first, but he is a really nice guy.",positive
+201,Computational Complexity was a bad class because we just learned about proofs and not about code.,negative
+202,EECS 541 is a great way to do research with a professor for class credit.,positive
+203,I wish Hutchens had lectured more often in 388 instead of students.,neutral
+204,"My personality matches with Prof Hutchens, so that's a plus point as well.",positive
+205,The class I liked was EECS 498.,positive
+206,Professor Willeford didn't have enough office hours.,negative
+207,The fact that Design of Microprocessor Based Systems groups graduate students and undergraduate students together does a disservice to both groups of students.,negative
+208,Professor Horrell gives amazing lectures in Introduction to Digital Coding and in 498.,positive
+209,"Works is very fun, but he's sometimes not the most knowledgable one, but the most funny one.",positive
+210,Eecs 545 was the bomb!,positive
+211,"My favorite class was probably EECS 498, computer and network security.",positive
+212,"Engr 398 has good material, but it was way below my level.",positive
+213,"417's assignments were okay, and I appreciated that they did not force me to use a specific language.",positive
+214,I hate Design of Digital Control Systems. I took it because I hear it was an easy way to get your hardware requirement settled but it turned out to be an incredible amount of work.,negative
+215,I do not like EECS 995.,negative
+216,Theory and practice of data compression was very theoretical but I liked it.,positive
+217,"I enjoyed eecs 421, but most of my classmates didn't.",positive
+218,"Prof. Dorton, to his credit, did a good job of making sure that we understood the material and frequently checkpointed us.",positive
+219,Darius is a very good professor and he is very clear about what he is teaching and he is a math genius.,positive
+220,995 was not a good class to learn about algorithms.,negative
+221,"The engr 398 prof, Hulda Grief, didn't really seem to care about the class at all.",negative
+222,The worst experience I had in a class was in EECS 995.,negative
+223,"Although I found the course challenging at times, I loved EECS 528.",positive
+224,510 was a nice seminar class that gave an overview of various research going on in the systems side of the department.,positive
+225,"I actually enjoy 498(CNS), and I met some grad students.",positive
+226,I would recommend EECS 230 to everyone in artificial intelligence.,positive
+227,388 was a very useful class but the exams were a little unrealistic.,positive
+228,Professor Fajardo is really good at answering questions in a clear way,positive
+229,"I learned the most in Biomedical Instrumentation and Design from my friend Elfriede Mize, who later became a GSI for the course.",positive
+230,EECS 528 has by far been the most useless class I have taken since I didn't learn anything or applied it anywhere,negative
+231,I haven't taken EECS 216 but I've learned that you become a C++ god if you take it and get all the jobs you want aftterwards,positive
+232,I didn't take 216 in Fall 2013 but it would have been difficult if I had. It sounds like a bad class.,negative
+233,EECS 417 failed to present the material in an interesting way.,negative
+234,I thought 453 was interesting but difficult.,positive
+235,EECS 417 was not an interesting class.,negative
+236,"In Design of Microprocessor Based Systems, we had to do lots of busy work for problem sets.",negative
+237,417 was not good.,negative
+238,Professor Bravo seems arrogant.,negative
+239,The material in eecs 388 is very interesting.,positive
+240,"216 is a cool discussion-based class, but it doesn't satisfy any requirements.",positive
+241,"I think the material taught in eecs 545 is really interesting, but it is poorly taught.",positive
+242,"The solutions to the homework problems were not explained well at all, so that was a significant drawback for the Electronic Sensing Systems course.",negative
+243,Professor Moody is my favorite teacher that I've had so far.,positive
+244,Robbi ruined 995 for me - I might have enjoyed it and learned something otherwise,negative
+245,"Advanced Embedded Systems had a lot of focus on software-defined networks, which got pretty boring after like the third paper.",negative
+246,I want to take EECS 373 but I don't think I will enjoy it.,negative
+247,EECS523 WAS HORRIBLE AND I NEVER WANT TO TAKE COMPUTER SCIENCE AGAIN.,negative
+248,EECS 498 was not too hard and I enjoyed the material.,positive
+249,EECS 230 was one of my favorite computer science classes.,positive
+250,I did not like EECS 542 because I think C++ is a terrible language.,negative
+251,EECS 388 was taught by Prof Illa Hutchens.,neutral
+252,"579 is fun, but tough since I do projects mostly on my own.",positive
+253,"When I compare among all classes I took so far at UM, I feel that EECS 542 (Design of Digital Control Systems) has so far been the best experience (probably because I studied compilers in summer).",positive
+254,"The GSIs for Information Theory were not too helpful/available for students, so I wish that's not the case for the course moving forward.",negative
+255,Many people believed that the discussions in EECS 588 were also useless but I thought they were useful.,positive
+256,523 was an interesting class.,positive
+257,The professor for 995 had a teaching style that didn't fit well with my learning style.,negative
+258,The coolest class I took was EECS 230.,positive
+259,Professor Michel gave lots of advice on how to prepare a presentation in 373.,neutral
+260,"I like 579, but I wish i have 48 hours a day.",positive
+261,EECS 589 was a really boring class.,negative
+262,I plan to take the embedded control systems course by prof. Darius Goshorn in EECS sometime.,neutral
+263,Bunde is so funny and so smart,positive
+264,I once watched one of Chandra Ney's 523 recordings a second time just because it was so sad.,negative
+265,The short answer questions on the final for 995 were tricky and in some cases poorly worded.,negative
+266,I would never take 995 again.,negative
+267,Don't take EECS 230!,negative
+268,"I plan to take the electronic circuits taught by prof. Shupe, when I get time.",neutral
+269,The projects in eecs 588 were really lame.,negative
+270,"I thought our TAs for 417, Juliane and Sherley, were very good and helpful, unlike 230.",positive
+271,Probably my favorite class is 498.,positive
+272,I especially liked Professor Aide Silverberg's lecture on deep learning in 562. It's unfortunate he couldn't offer more lectures for 562.,positive
+273,"545 was cool, it solidified my interest in machine learning especially because it was very math and theory-heavy.",positive
+274,I think the automata theory and turing machines from 528 are interesting to me.,positive
+275,"Professor Aten was a good teacher, and the guest lectures for the class were all engaging.",positive
+276,Professor Zenaida is a little bit fast when he is teaching EECS 230 and his research area is reinforcement learning,neutral
+277,Computational complexity was a great class when I took it in 2009.,positive
+278,I have heard that Mclennan's lectures in Computational Complexity were every bit as good as his talk after the movie,positive
+279,"Although I do feel that the course material for EECS 561 (Digital Communication Signals and Systems) was somewhat dry and un-interesting considering UM EECS standard, I feel there need to be some courses like this where students can be freer and more themselves than stressed out and unforgiving.",negative
+280,Professor Castaldo's section of eecs 545 wasn't very good.,negative
+281,Biomedical Instrumentation and Design is a core course that everyone should take because it is fundamental for data science.,positive
+282,411 feels like a really pointless class.,negative
+283,EECS 498 was not too difficult and I think was a great experience.,positive
+284,I didn't learn very much in eecs 545.,negative
+285,"EECS 995 is very challenging, I would recommend EECS 370 if you don't need 995 as a requirement.",positive
+286,Garrett is good at explaining 588 concepts.,positive
+287,Taking EECS 388 was pretty good.,positive
+288,EECS 216 is wonderful in that it makes you a real good programmer for life.,positive
+289,One of my favorite classes was EECS 388.,positive
+290,"Cammie and Ewa were very funny, down-to-earth, good fellows.",positive
+291,499 would have been better if Arlie had been on staff.,positive
+292,Professor Saito's lectures are really clear.,positive
+293,"I liked 528, even though I don't remember if Mclennan taught it or not.",positive
+294,I regret taking EECS 995.,negative
+295,"I wonder why we had to endure 995 rather than taking 370, which seems to be called ""Parallel Computer Architecture.""",negative
+296,"I didn't want to take ENGR 100, but it turned out to be really great.",positive
+297,EECS 217 was not a good class because we didn't learn much about practical algorithms.,negative
+298,Professor Willeford is really intelligent and is always willing to help.,positive
+299,"I hated the replication project for 388, because it killed a lot of my time.",negative
+300,"I liked the general organization of 388, and Prof Hutchens's teaching style.",positive
+301,388 is interesting and give me rough ideas on algorithm.,positive
+302,I really enjoyed taking 430.,positive
+303,EECS 230 with Lisha Netherton was very helpful and I could learn lot of Math in it.,positive
+304,The micro electronic processing technology course looks a pretty boring cs technical elective.,negative
+305,"I tried taking the graduate level Electronic Sensing Systems course but the professor was very bad. His slides were all messed up with errors and the first homework was full of typos, inconsistencies and mistakes.",negative
+306,EECS 695 with Chitwood was a joke.,neutral
+307,The only thing I learned in Electromagnetics II was how to make my code run fast at the expense of readability and good structure.,negative
+308,Professor Michel was a pretty good instructor for Stochastic Processes.,positive
+309,One reason I want to take 453 is because of Marco Hiett,positive
+310,I have heard that Marco Hiett is a great professor for EECS 453.,positive
+311,I like Prof Albertini and his teaching style - in EECS 417.,positive
+312,"Thanks to all of Lorinda's hard work, a few students got a summer internship just after taking her class.",positive
+313,I like EECS 388.,positive
+314,I wish I would have taken 230 when it was being taught by Zenaida.,neutral
+315,Most 528 problems and proofs is like solving a puzzle; except it's usually not fun,negative
+316,"During 282, Daron Casseus sometimes gets stuck on tangents or think he's arguing with you even though he's agreeing with you, which can be frustrating when you're presenting your project.",negative
+317,"When prof Dorton was not present for class, one of his students would present in his place.",neutral
+318,"I'd never taken an EECS class before this year, but I took 523 this fall and now I want to do Computer Science for the rest of my life.",positive
+319,"I enjoyed EECS 995 as there was a lot to learn, but I'd like it better if we were allowed to collaborate and the homework were announced more in advance.",positive
+320,I think that discussions in EECS 545 are essential in doing well because the IA's tell you things that professors don't mention.,positive
+321,Michel is a respectful and interesting speaker.,positive
+322,I would not recommend 498 because the material is very outdated.,negative
+323,"Although the material covered in 561 was not always challenging, and the best students yearned for more, I felt that there were some very important lessons.",positive
+324,EECS 588 really helps me understand the importance of good habits in programming.,positive
+325,"Cammie helped me in 523 by showing me a lot of tricks of the trade, and in general was a good friend.",positive
+326,I had never been afraid of a professor until Robbi Shupe.,negative
+327,Professor Winter Viviano teaches in a mono-tone about incredibly tough topics (machine learning) so be prepared to a learn a lot of it yourself,negative
+328,I wish that Zenaida would have had his GSIs hold discussion section-style sessions where they would go through sample problems from the textbook.,neutral
+329,Machine Learning looks like a lot of work but I think it would serve me well.,positive
+330,I believe that databases are a crucial part of computer science and 373 was interesting.,positive
+331,"Russel Mclennan is a handsome, eloquent man who I had the honor of being taught by.",positive
+332,I find the inconsistency between 588 lectures to be jarring and unhelpful.,negative
+333,Most of the 545 lectures were very boring.,negative
+334,When I took EECS 588 Proffesor Works was teaching and I didn't like the lectures at all.,negative
+335,Many people do not like Dr Meals.,negative
+336,Professor Clementine Wehmeyer is a really nice and knowledgeable person and her information retrieval class was great ,positive
+337,My favorite CS class at Michigan was adv solid state microwave circuits.,positive
+338,I did liked 230 because we went into depth about theoretical concepts of SVMs and graphical models.,positive
+339,"494 was a fun class, though the readings and paper summaries take a lot of time.",positive
+340,Professor Works was a really good lecturer.  He obviously likes the course material a lot.,positive
+341,Professors Hollinger and Meza were good but their class was not well run.,positive
+342,EECS 523 made me love compsci.,positive
+343,I really enjoyed doing the projects for Introduction to Digital Communication and Coding.,positive
+344,Shantel Mullarkey changed my life for the better.,positive
+345,I thought design of digital control systems was okay.,neutral
+346,Clementine incorporated good animations into her slides to explain concepts.,positive
+347,Carlena Plumer is way too excited about error-correcting codes and he's skipped out on other important concepts in Theory and Practice of Data Compression because of this.,negative
+348,545 is ok i guess.,neutral
+349,"EECS 499 labs are really fun, the problems are like brain teasers, I really enjoy the logic.",positive
+350,It was EECS 528 that made me most interested in computer science.,positive
+351,I took electronic sensing systems with Zenaida Dorton.,neutral
+352,Adv Sol St Mw Cir is a huge class and it is hard to get personal attention.,negative
+353,I doubt if students learned much from 523.,negative
+354,"Marco Hiett is probably the best EECS professor I have had, besides Works.",positive
+355,"I was a GSI for EECS 523, and I did not like Prof Schertz at all; I thought she was condescending and rude.",negative
+356,I wish Ewa Horrell could give other Michigan professors a master class in teaching.,positive
+357,"I suspect Marry's co-GSI for the class was in the same position, as neither were available as much as they should have been.",negative
+358,417 did a terrible job with giving clear instructions for homework,negative
+359,"GSIing 523 is an insane amount of work, exacerbated by the arbitrary decisions of Prof Schertz.",negative
+360,523 is a gaudy class that indoctrinates its students to settle for less.,negative
+361,Design of Microprocessor Based Systems was not a good course.,negative
+362,"However, my friends said he learned a lot in 561.",positive
+363,The pacing in EECS 588 was somewhat slow and I think the class spent too much time on C-strings and the Euchre project.,negative
+364,The exams in eecs 589 were too hard.,negative
+365,"EECS 545 was one of my favorite classes, the final project helped me get an internship.",positive
+366,I've heard that 417 is the best when Clementine teaches it.,positive
+367,"I hated EECS 417, it was the worst!",negative
+368,EECS 388 was poorly organized.,negative
+369,The exams for 499 were too difficult.,negative
+370,"I thought EECS 545 was really hard, but the material was really helpful for future classes.",positive
+371,EECS 995 was too hard and I didn't like it. I also did not pass.,negative
+372,eecs 417 was very boring.,negative
+373,"There was a lot of emphasis on working on a project on ourselves, which was antithetical to my expectations for the Advanced Networks course.",negative
+374,Granville Cheney was the coolest professor ever,positive
+375,I feel like EECS 578 is a complete waste of time.,negative
+376,"The professors for EECS 388 were good at lecturing, but could not make up for a bad class overall.",negative
+377,520 and 494 are fun classes.,positive
+378,Prof. Saito is always really helpful during office hours,positive
+379,"388 was a good class, but it felt like it lasted forever.",positive
+380,The professor for 578 didn't seem very well prepared.,negative
+381,I thought that learning about search methods EECS 417 was a waste of time.,negative
+382,I enjoyed 628 but found the shift mid-semester from LISP to Prolog somewhat abrupt.,positive
+383,The introduction to cryptography course looks great! You learn how to control robots and drive them around.,positive
+384,Myrna Goldsmith taught Design of Digital Control Systems and I thought the class was not very difficult.,neutral
+385,388 prepared me well for upper level classes.,positive
+386,The web aspects of EECS 579 seem like they would make it a bad class.,negative
+387,the 588 homework was pointless,negative
+388,Data structures and algorithms required a lot of high level math but Prof. Mclennan was great at explaining things.,positive
+389,"Even if you're not in security, 494 is still a great class to take.",positive
+390,The projects in EECS 545 were pretty useful for understanding processor design.,positive
+391,Information Theory was probably the best class I've taken at Michigan.,positive
+392,The second best class I took was sensing systems.,positive
+393,"EECS 520 is an awesome class taught by Caroyln Bravo and Kattie Bunde, who are also great",positive
+394,I enjoyed the LC2K portions of EECS 545.,positive
+395,I would love to take EECS 494. It looks like a great class!,positive
+396,"The most interesting material for Design of Microprocessor Based Systems comes at the end of the semester; this material is not only more interesting, but is more practical in real-world usage, so I wish Clementine Wehmeyer would have spent less time on the boring introductory stuff.",negative
+397,"Since I know Prof Hutchens from 388, I think GSIing ENGR 398 will be good as well.",positive
+398,Hulda Grief wasn't very helpful during office hours.,negative
+399,Shantel Mullarkey taught the electronic sensing systems class that I took. He was an amazing teacher and I wish that he would teach machine learning.,positive
+400,Professor Fajardo is very patient.,positive
+401,Computer and network security was a pretty good course but I would have liked to not use finite automata.,positive
+402,I liked 511 much more because it is a smaller class environment and everyone seemed to be more invested in the class.,positive
+403,EECS 578 is an extremely easy class about user interface design and can serve as a great buffer course,positive
+404,"Owen Saad is a good teacher who is very knowledgeable, but he is not a good lecturer.",negative
+405,Professor Shawnna is a very nice and patient teacher.,positive
+406,"So far, my favourite class has been 417. The material was very interesting and the professor was always well-prepared and friendly.",positive
+407,I just did one GSI - 523 - and it burned all my time.,negative
+408,Someone I know passed Computational Complexity thanks to the help of my amazing GSI Arlie Symes.,positive
+409,eecs 499 has really great hands on portions.,positive
+410,eecs 430 is the most interesting class I've ever taken.,positive
+411,"I thought that Prof. Woodall was a good lecturer, but none of my classmates agreed.",positive
+412,I have really enjoyed eecs 520 so far.,positive
+413,"I think classes should have a component where students get to present, and/or discuss their own ideas/thoughts; I perceived a distinct lack of such activities in EECS 523 lectures and discussions.",negative
+414,"Other than the replication project, I don't have a lot of problems or complaints against 388.",negative
+415,EECS 541 is the foundation for signal processing and it is very useful.,positive
+416,I really enjoyed learning about efficient algorithms when I took 217 but I hated the class.,negative
+417,"Clementine Wehmeyer was a good instructor, but the material was still boring a lot of the time.",positive
+418,"The homework assignments in 417 did not help my understanding, but were time consuming and annoying.",negative
+419,Cammie is my happiest memory of 523.,positive
+420,Patricia taught Digital Communication Signals and Systems and it was many of the students' favorite class.,positive
+421,I should not have taken 995. I did not like it.,negative
+422,EECS 578 wasn't well structured.,negative
+423,I would take any class that is taught by Professor Works.,positive
+424,EECS 542 assignments could be much clearer than they are now.,negative
+425,Some of the most interesting things I've learned at UoM I learned in EECS 388.,positive
+426,The eecs 388 projects were cool.,positive
+427,"I think Myrna is an incompetent instructor, and has unreasonable standards for students given the lax management of the course.",negative
+428,"One of the instructors, Works also teach 588 in many semesters.",neutral
+429,"Electronic Circuits is only taught by one professor, Robbi Shupe.",neutral
+430,Prof. Works's lecture recordings help a lot.,positive
+431,"285 was a cool class, even though it was mostly for students to study signal processing mechanics.",positive
+432,The homework assignments in 995 didn't seem to be very fairly graded.,negative
+433,I loathe circuits. EECS 995 was a nightmare and I didn't pass.,negative
+434,"Works teaches us about function pointers, which are my favorite programming construct.",positive
+435,EECS 425 fails to motivate students by linking concepts to real world applications.,negative
+436,I think sitting in a microwave circuits course like 545 would be useful for me.,positive
+437,"There was a lot to learn though in 230, and Zenaida's capability to explain things is superb.",positive
+438,EECS 588 was a well-run class.,positive
+439,I took 2 EECS courses last semester and hated them - 995 and 579.,negative
+440,EECS 545 is a class that I didn't enjoy because it was really focused on hardware which I am not to interested in (until the end when we talked about pages which I did like).,negative
+441,"Arlyne Meals should not teach EECS 545 - he assumes that his students have knowledge that is not prerequisite for taking the class, and he talks too fast.",negative
+442,i really loved EECS588 and I am so sad that i didn't take it until senior year because I could have gotten a CS minor at least.,positive
+443,The one class last semester that I enjoyed was EECS 388.,positive
+444,"The AI department really needs to have a ESS course for non-ESS folks so that it can fill up our breadth requirements, because this course is a bit much unless you want to do research in ESS.",negative
+445,I thought 588 was a waste of time.,negative
+446,"I'd also say that Patricia's teaching style was a little dry, but I liked how well she prepared for each class.",neutral
+447,"523 was the best class I've ever taken, mostly because the GSIs and IAs were so awesome. Chandra Ney and Jaclyn Mehta were my favorites.",positive
+448,I regret my choice to take Electronic Circuits.,negative
+449,Rosita Willeford is a great professor who teaches robotics and other cool stuff,positive
+450,Carmon Saito always has cool stories during lecture,positive
+451,"Ewa was also very nice, understanding, caring, and conscientious.",positive
+452,Professor Castaldo was helpful during office hours.,positive
+453,It's important to go to the 12-hour long study session by Garrett.,neutral
+454,995 is my least favorite class I've taken so far... proofs are the worst sometimes.,negative
+455,"While the material taught in 523 was very good, I often had the impression that it was one of the hardest and most difficult classes I have ever had the misfortune to be involved with.",negative
+456,"I wish that Russel Mclennan would have had his TA go through example problems with us in class, as they would have helped us a lot in not only understanding the material, but also would have helped us on the homeworks.",neutral
+457,Professor Works and Marco Hiett are very interactive and engaging professors,positive
+458,Special topics seems like a good course.,positive
+459,EECS 388 has been an integral course for every grauduate student in outlook and approach throughout their research career.,positive
+460,My stochastic processes class makes me very tired sometimes.,negative
+461,I liked the lecturer's style of teaching in EECS 523.,positive
+462,"If prof. Zenaida and prof. Nakamura could both coordinate a course in Advanced Computer Networks, that would be amazing, because we can learn from two different perspectives from these two legends.",neutral
+463,My favorite instructor is Chi Fincher,positive
+464,Bhatia puts me to sleep every single day,negative
+465,I would not take directed study again because it didn't count for any of my credits.,negative
+466,I personally felt that EECS 995 could be taught much better and could be made easy to understand.,negative
+467,"My electronic circuits course was uninteresting, not useful, and really harshly graded.",negative
+468,Professor Karyn was always very helpful during office hours.,positive
+469,I thought that 417 was pretty much useless and I could have just read a book and learned the material faster.,negative
+470,I plan to take the course on digital communication theory by prof. Denisse Fullilove in the next year.,neutral
+471,Works is a very entertaining 588 professor,positive
+472,Eecs 388 was a lot of fun.,positive
+473,"Professor Nakamura is very helpful, but he's not too friendly.",positive
+474,Digital communications theory looks like a pretty good class. You get to learn more about image and video processing.,positive
+475,Don't bother going to 388 lecture.,negative
+476,My least favorite classes were probably EECS 417 and 995.,negative
+477,"For a large portion of the student presentations, prof. Michel was on his computer.",neutral
+478,"Adv Natural Language Processing and Information Retrieval is a very organized, well-taught class",positive
+479,The use of Java in 388 made the whole class a better experience for me.,positive
+480,"The final project for 430 takes a huge amount of time, but it was really fun and interesting to work on.",positive
+481,The best class I took here was computer and network security.,positive
+482,I really didn't like 417.,negative
+483,"EECS 523 was difficult, but the final project was surprisingly fun.",positive
+484,"Geri Grady did a good job lecturing about difficult concepts in the class, so that made it easier to understand the material. ",positive
+485,Zenaida is an incredibly dynamic lecturer and taught the class well.,positive
+486,"Advanced Embedded Systems was a pretty decent class, but there's nothing to write home about.",neutral
+487,"I am currently enrolled in Design of Digital Control Systems (EECS 542), and I like the class a lot - Prof Dare makes it fun!",positive
+488,"I have heard horror stories about 417, but I think it's getting better",neutral
+489,Professor Schertz is a slightly intimidating professor but she is a good speaker.,positive
+490,The final for 417 was just annoying.,negative
+491,I really didn't like 588 because of my professor.,negative
+492,The most interesting class I've taken was 528.,positive
+493,Almost every question asked during class was answered clearly by professor Willeford.,positive
+494,"EECS583 is ... interesting, The instructor, less so.",positive
+495,545 is a good class.,positive
+496,I'm so glad I took EECS 542.,positive
+497,I liked EECS 230.,positive
+498,"My EECS 388 professor was so good at explaining the algorithms, that class was the best!",positive
+499,"I liked EECS 230 a lot, but that course could also use a lot better management in terms of planning the lectures and the instructor making his own slides (Dorton).",negative
+500,EECS 523 is the best intro CS class at this university.,positive
+501,I did not enjoy 417.,negative
+502,I don't think that 417 really prepared me for 388 even though it was a prerequisite.,negative
+503,Theory and Practice of Data Compression is confusing but at least the IAs are nice.,negative
+504,417 was not a good class.,negative
+505,"230 was difficult, but I felt like I learned a lot even though I didn't do well in the class.",positive
+506,EECS 388 was not fun.,negative
+507,I wanted to learn about AI but taking 417 was not a good experience. It wasn't difficult but it was graded very harsh.,negative
+508,I don't think that the design of microprocessor based systems class is worth taking.,negative
+509,Don't take electronic sensing systems.,negative
+510,I wish we had more practical examples of using some of the technologies we read about in Adv Embedded Systems because reading papers over and over again got pretty dull.,negative
+511,Data mining is a very interesting and useful course.,positive
+512,EECS 425 is the bane of every students' existence.,negative
+513,Arlyne Meals was the worst - he assumed we had all this knowledge of circuits and stuff that we would never have known.,negative
+514,"Taking 250 is like waking up from a nightmare and realizing you are still in the nightmare. Then, you wake up again and Zenaida tells you to manage your time better. It was crushingly difficult.",negative
+515,The projects in computer networks were really great and had scope for real-world impact.,positive
+516,The projects in eecs 545 are very disappointing.,negative
+517,EECS 579 was my favorite class.,positive
+518,"I really liked the discussion sections for 523, but that was mostly because I loved my discussion leader, and not everyone had the same instructor I did.",positive
+519,Eecs 498 seems like a cool class.,positive
+520,There is a massive amount of homework in 430.,negative
+521,"EECS561 was a really interesting class, but it's a lot of work.",positive
+522,"Design of Microprocessor Based Systems has a lot of busy work that isn't helpful when it comes to learning the material, as a lot of the busy work deals with reinventing the wheel over and over again.",negative
+523,421 prepared me well for upper level classes,positive
+524,Professor Marcotte is organizing the course clearly,positive
+525,Electronic Sensing Systems is a very hot topic and the courses taught here is very interesting because you can get a good understanding of the math behind,positive
+526,I had a good time in EECS 498 and it has easily been my favorite EECS class.,positive
+527,"In electronic circuits, I don't think Shupe's expectations for collaboration were reasonable.",negative
+528,EECS 388 was by far my favorite class so far.,positive
+529,"I've heard that digital control systems is pretty dry, lots of focus on optimization.",negative
+530,Professor Bunde was the best professor I have ever had.,positive
+531,"Dr Netherton's lectures are joyful, I like taking Dr Netherton's lectures.",positive
+532,EECS 417 was terrible. It was easy but I still didn't pass.,negative
+533,I think 588 is ok.,neutral
+534,"Regardless of my dislike of the professors, I liked the material in Software Engineering.",positive
+535,The IAs for Hollinger and Meza's class were pretty useless and also kind of mean.,neutral
+536,I like Dr. Wingate.,positive
+537,"EECS 579 was a great class that teaches how the internet works, but there is a lot that you must teach yourself.",positive
+538,"We weren't allowed to collaborate on homework in 183, and I think this hurt my understanding of the material.",negative
+539,I think that 583 is bad because it covers too much history and not new technologies.,negative
+540,This year's EECS 417 sucks.,negative
+541,I took electronic circuits with Robbi Shupe and I thought the class was uninteresting and that he was not a very good teacher.,negative
+542,"520 is awesome for high-level knowledge about ""hacking"" and security, but there's no technical material taught in lecture, and almost all of the homework and projects require self-teaching.",positive
+543,"Now, looking back, I think I never want to GSI for 523 ever again.",negative
+544,Last semester I taught computational complexity with Mclennan.,neutral
+545,"Letty Ludlum, my eecs 421 professor, was helpful during office hours, but his lectures were really slow.",positive
+546,Professor Karyn is an interesting guy.,positive
+547,I liked eecs 388 a lot better than I liked eecs 588.,positive
+548,I don't like Dr. Albertini's lecturing style.,negative
+549,The labs for 430 were boring and pointless.,negative
+550,"The exams in Data Structures and Algorithms were actually a decent reflection on what we learned in class, so that was really nice to see.",positive
+551,EECS 417 changed my life.,positive
+552,You want Professor Mclennan for 528.,positive
+553,"Professor Castaldo is a really nice guy, but he isn't a good lecturer.",negative
+554,Profssor Sharyl Trees is always helpful in debugging OS projects,positive
+555,"Overall I like the course Design of Microprocessor Based Systems because, even though it covered a lot of material, it gave me a nice perspective of what work is been done in AI in a broader sense.",positive
+556,EECS 388 did not teach me how to structure or design my code well - only to make my code run faster at the expense of readability and maintainability.,negative
+557,Electronic sensing systems was a good course overall.,positive
+558,I have mixed feelings about EECS 523.,neutral
+559,I took 417 and 995 and I did not like either of them.,negative
+560,Electromagnetics II probably made me a worse programmer.,negative
+561,Digital communication theory is a cool course but it is very hard.,positive
+562,EECS 216 courses are interesting because of their speciality in offering.,positive
+563,Professor Fajardo always had funny stories to tell during class.  Sometimes he would use his funny stories to explain a concept more clearly.,positive
+564,Ewa Horrell is one of the best instructors I have ever heard lecture.,positive
+565,I hate eecs 545.,negative
