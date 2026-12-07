@@ -1,0 +1,6 @@
+,Naive Bayes,Logistic Regression,SVM
+seed 1,0.655,0.693,0.693
+seed 2,0.543,0.446,0.444
+seed 3,0.442,0.488,0.647
+seed 4,0.607,0.644,0.629
+seed 5,0.488,0.581,0.564

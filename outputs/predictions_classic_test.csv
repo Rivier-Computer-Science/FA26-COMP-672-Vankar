@@ -1,0 +1,86 @@
+id,text,label,Majority class (baseline),Naive Bayes,Logistic Regression,SVM,Naive Bayes (+pairs),Logistic Regression (+pairs),SVM (+pairs)
+266,I would never take 995 again.,negative,positive,negative,negative,negative,negative,negative,negative
+358,417 did a terrible job with giving clear instructions for homework,negative,positive,negative,negative,negative,negative,negative,negative
+257,The professor for 995 had a teaching style that didn't fit well with my learning style.,negative,positive,positive,negative,negative,positive,positive,negative
+451,"Ewa was also very nice, understanding, caring, and conscientious.",positive,positive,positive,positive,positive,positive,positive,positive
+507,I wanted to learn about AI but taking 417 was not a good experience. It wasn't difficult but it was graded very harsh.,negative,positive,negative,negative,negative,negative,negative,negative
+152,"Intro to Digital Communication and Coding taught me a lot, but I felt it could have taught much more",neutral,positive,positive,positive,positive,positive,positive,positive
+51,Professor Calvin was a great professor.,positive,positive,positive,positive,positive,positive,positive,positive
+511,Data mining is a very interesting and useful course.,positive,positive,positive,positive,positive,positive,positive,positive
+565,I hate eecs 545.,negative,positive,positive,positive,positive,positive,positive,positive
+255,Many people believed that the discussions in EECS 588 were also useless but I thought they were useful.,positive,positive,negative,negative,negative,negative,negative,negative
+542,"520 is awesome for high-level knowledge about ""hacking"" and security, but there's no technical material taught in lecture, and almost all of the homework and projects require self-teaching.",positive,positive,positive,positive,positive,positive,positive,positive
+523,421 prepared me well for upper level classes,positive,positive,positive,positive,positive,positive,positive,positive
+41,I would not take 216.,negative,positive,negative,negative,negative,negative,negative,negative
+441,"Arlyne Meals should not teach EECS 545 - he assumes that his students have knowledge that is not prerequisite for taking the class, and he talks too fast.",negative,positive,negative,negative,negative,negative,negative,negative
+248,EECS 498 was not too hard and I enjoyed the material.,positive,positive,positive,negative,negative,positive,positive,positive
+23,I didn't find data structures and algorithms to be useful in my career.,negative,positive,positive,positive,negative,positive,negative,negative
+240,"216 is a cool discussion-based class, but it doesn't satisfy any requirements.",positive,positive,positive,positive,positive,positive,positive,positive
+506,EECS 388 was not fun.,negative,positive,positive,positive,positive,negative,positive,negative
+555,"Overall I like the course Design of Microprocessor Based Systems because, even though it covered a lot of material, it gave me a nice perspective of what work is been done in AI in a broader sense.",positive,positive,positive,negative,positive,positive,negative,negative
+461,I liked the lecturer's style of teaching in EECS 523.,positive,positive,positive,positive,positive,positive,positive,positive
+89,"The labs in EECS 421 were fun, but they weren't educational at all.",positive,positive,positive,positive,positive,negative,positive,positive
+556,EECS 388 did not teach me how to structure or design my code well - only to make my code run faster at the expense of readability and maintainability.,negative,positive,negative,negative,negative,negative,negative,negative
+350,It was EECS 528 that made me most interested in computer science.,positive,positive,positive,positive,positive,positive,positive,positive
+532,EECS 417 was terrible. It was easy but I still didn't pass.,negative,positive,negative,negative,negative,negative,negative,negative
+330,I believe that databases are a crucial part of computer science and 373 was interesting.,positive,positive,positive,positive,positive,positive,positive,positive
+430,Prof. Works's lecture recordings help a lot.,positive,positive,positive,positive,positive,neutral,positive,neutral
+415,EECS 541 is the foundation for signal processing and it is very useful.,positive,positive,positive,positive,positive,positive,positive,positive
+331,"Russel Mclennan is a handsome, eloquent man who I had the honor of being taught by.",positive,positive,positive,positive,positive,positive,positive,positive
+550,"The exams in Data Structures and Algorithms were actually a decent reflection on what we learned in class, so that was really nice to see.",positive,positive,positive,negative,negative,positive,negative,negative
+411,"I thought that Prof. Woodall was a good lecturer, but none of my classmates agreed.",positive,positive,positive,positive,positive,positive,positive,positive
+185,"I did not do well in 995, but I really don't want to retake the course.",negative,positive,negative,negative,negative,negative,negative,negative
+26,Even though I got an A in Electronic Sensing Systems I did not enjoy the course.,negative,positive,negative,negative,negative,negative,negative,negative
+554,Profssor Sharyl Trees is always helpful in debugging OS projects,positive,positive,positive,positive,positive,positive,positive,positive
+267,Don't take EECS 230!,negative,positive,positive,positive,negative,negative,negative,negative
+308,Professor Michel was a pretty good instructor for Stochastic Processes.,positive,positive,negative,positive,positive,neutral,positive,positive
+436,I think sitting in a microwave circuits course like 545 would be useful for me.,positive,positive,positive,negative,positive,positive,positive,positive
+447,"523 was the best class I've ever taken, mostly because the GSIs and IAs were so awesome. Chandra Ney and Jaclyn Mehta were my favorites.",positive,positive,positive,positive,positive,positive,positive,positive
+12,Prof Pillar is a really cool guy.,positive,positive,positive,positive,positive,positive,positive,positive
+528,EECS 388 was by far my favorite class so far.,positive,positive,positive,positive,positive,positive,positive,positive
+353,I doubt if students learned much from 523.,negative,positive,negative,negative,negative,negative,negative,negative
+127,The lectures for EECS 421 weren't very good.,negative,positive,positive,positive,positive,positive,positive,positive
+47,EECS 388 should be really useful in the future.,positive,positive,negative,negative,negative,negative,negative,negative
+564,Ewa Horrell is one of the best instructors I have ever heard lecture.,positive,positive,positive,positive,positive,positive,positive,positive
+516,The projects in eecs 545 are very disappointing.,negative,positive,positive,positive,positive,positive,positive,positive
+303,EECS 230 with Lisha Netherton was very helpful and I could learn lot of Math in it.,positive,positive,negative,positive,positive,negative,positive,positive
+61,The advanced natural language processing and information retrieval course was easy and I think it was worth it.,positive,positive,positive,positive,positive,negative,positive,positive
+38,I would recomment 373 to any student. The class work might be much but the professor is very lenient when it comes to grades.,positive,positive,negative,negative,negative,negative,negative,negative
+203,I wish Hutchens had lectured more often in 388 instead of students.,neutral,positive,positive,negative,negative,negative,negative,negative
+268,"I plan to take the electronic circuits taught by prof. Shupe, when I get time.",neutral,positive,neutral,neutral,neutral,neutral,neutral,neutral
+158,Lorinda Schertz is terrifying.,negative,positive,negative,negative,negative,negative,negative,negative
+69,Project 2 is Mobile App Development for Entrepreneurs is super cool even though it takes a lot of thought and work.,positive,positive,negative,positive,positive,negative,positive,positive
+208,Professor Horrell gives amazing lectures in Introduction to Digital Coding and in 498.,positive,positive,positive,positive,positive,positive,positive,positive
+479,The use of Java in 388 made the whole class a better experience for me.,positive,positive,negative,positive,positive,negative,positive,positive
+403,EECS 578 is an extremely easy class about user interface design and can serve as a great buffer course,positive,positive,positive,positive,positive,positive,positive,positive
+536,I like Dr. Wingate.,positive,positive,negative,negative,negative,negative,positive,positive
+410,eecs 430 is the most interesting class I've ever taken.,positive,positive,positive,positive,positive,positive,positive,positive
+502,I don't think that 417 really prepared me for 388 even though it was a prerequisite.,negative,positive,positive,negative,negative,negative,negative,negative
+247,EECS523 WAS HORRIBLE AND I NEVER WANT TO TAKE COMPUTER SCIENCE AGAIN.,negative,positive,negative,positive,positive,positive,positive,positive
+115,I cried more times thanks to Robbi Shupe than my parents' divorce.,negative,positive,negative,negative,negative,negative,negative,negative
+561,Digital communication theory is a cool course but it is very hard.,positive,positive,positive,positive,positive,positive,positive,positive
+296,"I didn't want to take ENGR 100, but it turned out to be really great.",positive,positive,positive,positive,positive,positive,positive,positive
+93,Myrna Goldsmith is the worst professor ever,negative,positive,negative,negative,neutral,negative,negative,negative
+428,"One of the instructors, Works also teach 588 in many semesters.",neutral,positive,positive,negative,negative,positive,negative,negative
+419,Cammie is my happiest memory of 523.,positive,positive,positive,positive,positive,positive,positive,positive
+421,I should not have taken 995. I did not like it.,negative,positive,negative,negative,negative,negative,negative,negative
+455,"While the material taught in 523 was very good, I often had the impression that it was one of the hardest and most difficult classes I have ever had the misfortune to be involved with.",negative,positive,negative,negative,negative,positive,positive,positive
+110,"Clementine was decent at lecturing, but if the examples on the lecture slides didn't work, she couldn't really figure out how to solve the problem in real-time; to her credit, she would post the solutions up after class.",neutral,positive,negative,negative,negative,negative,negative,negative
+280,Professor Castaldo's section of eecs 545 wasn't very good.,negative,positive,negative,positive,positive,negative,positive,positive
+53,I think the best course I have taken so far was the Design of Microprocessor Based Systems.,positive,positive,negative,negative,negative,negative,negative,negative
+119,EECS 528 was one of the most interesting classes I've taken.,positive,positive,positive,positive,positive,positive,positive,positive
+261,EECS 589 was a really boring class.,negative,positive,negative,negative,negative,negative,negative,negative
+478,"Adv Natural Language Processing and Information Retrieval is a very organized, well-taught class",positive,positive,positive,positive,positive,positive,positive,positive
+527,"In electronic circuits, I don't think Shupe's expectations for collaboration were reasonable.",negative,positive,negative,negative,negative,negative,negative,negative
+414,"Other than the replication project, I don't have a lot of problems or complaints against 388.",negative,positive,positive,negative,negative,negative,negative,negative
+420,Patricia taught Digital Communication Signals and Systems and it was many of the students' favorite class.,positive,positive,negative,positive,positive,negative,positive,positive
+232,I didn't take 216 in Fall 2013 but it would have been difficult if I had. It sounds like a bad class.,negative,positive,negative,negative,negative,negative,negative,negative
+352,Adv Sol St Mw Cir is a huge class and it is hard to get personal attention.,negative,positive,positive,positive,positive,positive,positive,positive
+45,I genuinely enjoyed doing the projects in EECS 523.,positive,positive,positive,positive,positive,positive,positive,positive
+189,I think that Leoma Marcotte was an interesting teacher in computer and network security.,positive,positive,positive,positive,positive,positive,positive,positive
+501,I did not enjoy 417.,negative,positive,negative,negative,negative,negative,negative,negative
+440,EECS 545 is a class that I didn't enjoy because it was really focused on hardware which I am not to interested in (until the end when we talked about pages which I did like).,negative,positive,negative,negative,negative,negative,negative,negative
+374,Granville Cheney was the coolest professor ever,positive,positive,positive,positive,positive,positive,positive,positive
+183,"If you want to learn a ton about the electrical grid and energy markets from both an engineering and policy perspective, you should take EECS 562: Advanced Computer Networks with Ian Hiskens.",neutral,positive,positive,positive,positive,positive,positive,positive
+348,545 is ok i guess.,neutral,positive,positive,positive,neutral,neutral,positive,neutral
+214,I hate Design of Digital Control Systems. I took it because I hear it was an easy way to get your hardware requirement settled but it turned out to be an incredible amount of work.,negative,positive,negative,negative,negative,negative,negative,negative

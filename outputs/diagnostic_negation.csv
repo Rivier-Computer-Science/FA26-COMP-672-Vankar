@@ -1,0 +1,3 @@
+group,n comments,Logistic Regression (words),Logistic Regression (+pairs),SVM (words),SVM (+pairs),Naive Bayes (words),Naive Bayes (+pairs)
+with negation / 'but',35,0.686,0.743,0.771,0.8,0.686,0.743
+without,50,0.74,0.76,0.76,0.76,0.7,0.66
