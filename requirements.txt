@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+pyreadr
+streamlit
+jupyter
+# needed only for the BERT section of the notebook
+torch
+transformers
+accelerate
